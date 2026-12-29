@@ -276,6 +276,181 @@
       "archiveFormat": "tar.gz",
       "installMode": "side-by-side",
       "healthCheckProfile": "php-runtime-v1"
+    },
+    {
+      "name": "php",
+      "version": "8.2.35",
+      "platform": "windows",
+      "architecture": "x64",
+      "minimumOsVersion": "11.0",
+      "fileName": "php-8.2.35-windows-x64-community.tar.gz",
+      "url": "https://github.com/JimmyWon1028/fabdev-runtimes/releases/download/catalog-v5/php-8.2.35-windows-x64-community.tar.gz",
+      "size": 34713848,
+      "sha256": "626836e3bad5cae2517c407379948c76aa9832793ef148a8e00e64cecc643144",
+      "signature": null,
+      "sourceVerification": {
+        "method": "official-sha256",
+        "upstreamSha256": "798ffa4b9ce22a820d57048e9695df7245bf917ed067917f256942a10918a8cc"
+      },
+      "archiveFormat": "tar.gz",
+      "installMode": "side-by-side",
+      "healthCheckProfile": "php-runtime-v1"
+    },
+    {
+      "name": "php",
+      "version": "8.4.27",
+      "platform": "windows",
+      "architecture": "x64",
+      "minimumOsVersion": "11.0",
+      "fileName": "php-8.4.27-windows-x64-community.tar.gz",
+      "url": "https://github.com/JimmyWon1028/fabdev-runtimes/releases/download/catalog-v5/php-8.4.27-windows-x64-community.tar.gz",
+      "size": 36383640,
+      "sha256": "b29c4fc8c076f297260c712fa643a4ce0b7489bbeda233bc8044e3366f33718a",
+      "signature": null,
+      "sourceVerification": {
+        "method": "official-sha256",
+        "upstreamSha256": "93bd8a815a52156606fb906d0573437908c61f96e2cc52c03a51e36a41bf5236"
+      },
+      "archiveFormat": "tar.gz",
+      "installMode": "side-by-side",
+      "healthCheckProfile": "php-runtime-v1"
+    },
+    {
+      "name": "php",
+      "version": "8.4.27",
+      "platform": "macos",
+      "architecture": "arm64",
+      "minimumOsVersion": "13.0",
+      "fileName": "php-8.4.27-macos-arm64-community.tar.gz",
+      "url": "https://github.com/JimmyWon1028/fabdev-runtimes/releases/download/catalog-v5/php-8.4.27-macos-arm64-community.tar.gz",
+      "size": 51110980,
+      "sha256": "3807b54e3fa4e88d0c1096a77325725faa06155c4c544464d8a890bd4be01968",
+      "signature": null,
+      "sourceVerification": {
+        "method": "pgp",
+        "fingerprint": "9D7F99A0CB8F05C8A6958D6256A97AF7600A39A6",
+        "upstreamSha256": "dcf93923b0e38e0d5252b25b796520b5a47761a08b3488b6d0b5d1115764d3f0"
+      },
+      "archiveFormat": "tar.gz",
+      "installMode": "side-by-side",
+      "healthCheckProfile": "php-runtime-v1"
+    },
+    {
+      "name": "php",
+      "version": "8.2.35",
+      "platform": "macos",
+      "architecture": "arm64",
+      "minimumOsVersion": "13.0",
+      "fileName": "php-8.2.35-macos-arm64-community.tar.gz",
+      "url": "https://github.com/JimmyWon1028/fabdev-runtimes/releases/download/catalog-v5/php-8.2.35-macos-arm64-community.tar.gz",
+      "size": 49239915,
+      "sha256": "f1d4b68a0bf0916d550d3eb714681a216a0018e582164e93a8ac83647fd7acdf",
+      "signature": null,
+      "sourceVerification": {
+        "method": "pgp",
+        "fingerprint": "E60913E4DF209907D8E30D96659A97C9CF2A795A",
+        "upstreamSha256": "5737b98601fe5ab1b8c5db0c82ed3158acb9283ed3081ffe2faffb9ac81455e6"
+      },
+      "archiveFormat": "tar.gz",
+      "installMode": "side-by-side",
+      "healthCheckProfile": "php-runtime-v1"
+    },
+    {
+      "name": "php",
+      "version": "8.2.33",
+      "platform": "windows",
+      "architecture": "x64",
+      "minimumOsVersion": "11.0",
+      "fileName": "php-8.2.33-windows-x64-community.tar.gz",
+      "url": "https://github.com/JimmyWon1028/fabdev-runtimes/releases/download/catalog-v1/php-8.2.33-windows-x64-community.tar.gz",
+      "size": 34436122,
+      "sha256": "dc277feea7286980b412b6be43b7fbb74843192b21a5e124c10c233e4d01905c",
+      "signature": null,
+      "sourceVerification": {
+        "method": "official-sha256",
+        "upstreamSha256": "d0bd189522fa50255ee94ed4b340ed4330f5ae33a90a74205275b0f0b221d388"
+      },
+      "archiveFormat": "tar.gz",
+      "installMode": "side-by-side",
+      "healthCheckProfile": "php-runtime-v1"
+    },
+    {
+      "name": "php",
+      "version": "8.4.24",
+      "platform": "windows",
+      "architecture": "x64",
+      "minimumOsVersion": "11.0",
+      "fileName": "php-8.4.24-windows-x64-community.tar.gz",
+      "url": "https://github.com/JimmyWon1028/fabdev-runtimes/releases/download/catalog-v1/php-8.4.24-windows-x64-community.tar.gz",
+      "size": 36131486,
+      "sha256": "e6906df0ce0386a0b26db2b9c4aa5ed2dde8939bb30e2fafc383cb2099aee53b",
+      "signature": null,
+      "sourceVerification": {
+        "method": "official-sha256",
+        "upstreamSha256": "86470a30cbbaeafb259e727dfa5cd336f2f3f0a462cd6f8e3eac00fdbded13cb"
+      },
+      "archiveFormat": "tar.gz",
+      "installMode": "side-by-side",
+      "healthCheckProfile": "php-runtime-v1"
+    },
+    {
+      "name": "php",
+      "version": "8.5.10",
+      "platform": "windows",
+      "architecture": "x64",
+      "minimumOsVersion": "11.0",
+      "fileName": "php-8.5.10-windows-x64-community.tar.gz",
+      "url": "https://github.com/JimmyWon1028/fabdev-runtimes/releases/download/catalog-v1/php-8.5.10-windows-x64-community.tar.gz",
+      "size": 37138418,
+      "sha256": "ad325fd4cdf5c537e732522d4ea732f2b20fec6440d2099209c9f6ab7be2d5ed",
+      "signature": null,
+      "sourceVerification": {
+        "method": "official-sha256",
+        "upstreamSha256": "22ec430195984d233eb9e62c637a945bbcda06efca2f392d9d96d62c6acd34f8"
+      },
+      "archiveFormat": "tar.gz",
+      "installMode": "side-by-side",
+      "healthCheckProfile": "php-runtime-v1"
+    },
+    {
+      "name": "php",
+      "version": "8.4.24",
+      "platform": "macos",
+      "architecture": "arm64",
+      "minimumOsVersion": "13.0",
+      "fileName": "php-8.4.24-macos-arm64-community.tar.gz",
+      "url": "https://github.com/JimmyWon1028/fabdev-runtimes/releases/download/catalog-v1/php-8.4.24-macos-arm64-community.tar.gz",
+      "size": 51508954,
+      "sha256": "d2061309da8f76e0b70ca11897cd0fd39249096c5ddba352789a4b2bde747949",
+      "signature": null,
+      "sourceVerification": {
+        "method": "pgp",
+        "fingerprint": "9D7F99A0CB8F05C8A6958D6256A97AF7600A39A6",
+        "upstreamSha256": "e127be09a8506f4327c5cfa78a614b00d210714484ec215ce0011b4a03c00731"
+      },
+      "archiveFormat": "tar.gz",
+      "installMode": "side-by-side",
+      "healthCheckProfile": "php-runtime-v1"
+    },
+    {
+      "name": "php",
+      "version": "8.5.10",
+      "platform": "macos",
+      "architecture": "arm64",
+      "minimumOsVersion": "13.0",
+      "fileName": "php-8.5.10-macos-arm64-community.tar.gz",
+      "url": "https://github.com/JimmyWon1028/fabdev-runtimes/releases/download/catalog-v4/php-8.5.10-macos-arm64-community.tar.gz",
+      "size": 52772681,
+      "sha256": "becf06f1d74d63464c31bb05c5b2f3fadc2ce27fd4363dc4cbf92a4068d327e9",
+      "signature": null,
+      "sourceVerification": {
+        "method": "pgp",
+        "fingerprint": "D95C03BC702BE9515344AE3374E44BC9067701A5",
+        "upstreamSha256": "6a8bebaa4d5a979a38db29a9373e9851f60c6b11f72172c585947e78f3081957"
+      },
+      "archiveFormat": "tar.gz",
+      "installMode": "side-by-side",
+      "healthCheckProfile": "php-runtime-v1"
     }
   ]
 }
